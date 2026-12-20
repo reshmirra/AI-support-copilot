@@ -1,0 +1,13 @@
+.venv/
+llmops-env/bin/
+llmops-env/lib/
+llmops-env/include/
+llmops-env/share/
+llmops-env/etc/
+llmops-env/pyvenv.cfg
+**/.env
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.DS_Store
+.git

@@ -1,0 +1,22 @@
+# Secrets: never commit API keys
+.env
+**/.env
+
+# Virtual environments
+.venv/
+llmops-env/bin/
+llmops-env/lib/
+llmops-env/include/
+llmops-env/share/
+llmops-env/etc/
+llmops-env/pyvenv.cfg
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Test and tool caches
+.pytest_cache/
+
+# macOS
+.DS_Store
